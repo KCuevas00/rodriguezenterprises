@@ -1182,7 +1182,7 @@ a.island-craft-badge.vibez:hover{
 
 .door.security .door-name{
   font-family: var(--font-security) !important;
-  font-size: 1.15rem;
+  font-size: clamp(1.05rem, 1.45vw, 1.35rem);
   font-weight: 700;
   text-transform: uppercase;
   letter-spacing: 0.08em;
@@ -1192,17 +1192,17 @@ a.island-craft-badge.vibez:hover{
 
 .door.repair .door-name{
   font-family: var(--font-repair) !important;
-  font-size: 1.3rem;
+  font-size: clamp(0.95rem, 1.3vw, 1.25rem);
   font-weight: 600;
   text-transform: uppercase;
-  letter-spacing: 0.04em;
+  letter-spacing: 0.03em;
   color: #e0f2fe;
   text-shadow: 0 0 15px rgba(56, 189, 248, 0.45);
 }
 
 .door.maint .door-name{
   font-family: var(--font-maint) !important;
-  font-size: 1.25rem;
+  font-size: clamp(0.92rem, 1.25vw, 1.22rem);
   font-weight: 700;
   letter-spacing: -0.01em;
   color: #dcfce7;
@@ -1384,9 +1384,19 @@ a.island-craft-badge.vibez:hover{
   }
   .door-name{
     margin-bottom: 6px;
+    white-space: normal;
   }
   .door.vibez .door-name{
     font-size: 1.7rem;
+  }
+  .door.security .door-name{
+    font-size: 1.25rem;
+  }
+  .door.repair .door-name{
+    font-size: 1.22rem;
+  }
+  .door.maint .door-name{
+    font-size: 1.2rem;
   }
   .door-desc{
     opacity: 1;

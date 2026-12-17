@@ -433,21 +433,21 @@ document.addEventListener('DOMContentLoaded', function () {
         if (packageVal) smsLines.push('• Package: ' + packageVal);
         if (detailsVal) smsLines.push('• Notes/Drinks: ' + detailsVal);
       } else if (pagePath.includes('security') || (serviceVal && serviceVal.toLowerCase().includes('security'))) {
-        smsLines.push('🛡️ RODRIGUEZ SECURITY QUOTE REQUEST');
+        smsLines.push('🛡️ CROWN ELITE SECURITY QUOTE REQUEST');
         if (nameVal) smsLines.push('• Name: ' + nameVal);
         if (emailVal) smsLines.push('• Email: ' + emailVal);
         if (serviceVal) smsLines.push('• Coverage Needed: ' + serviceVal);
         if (dateVal) smsLines.push('• Date: ' + dateVal);
         if (detailsVal) smsLines.push('• Details: ' + detailsVal);
       } else if (pagePath.includes('appliance') || applianceVal) {
-        smsLines.push('🔧 APPLIANCE REPAIR SERVICE CALL');
+        smsLines.push('🔧 ROYAL APPLIANCE REPAIR SERVICE CALL');
         if (nameVal) smsLines.push('• Name: ' + nameVal);
         if (phoneVal) smsLines.push('• Phone: ' + phoneVal);
         if (applianceVal) smsLines.push('• Appliance: ' + applianceVal);
         if (brandVal) smsLines.push('• Brand/Model: ' + brandVal);
         if (detailsVal) smsLines.push('• Issue: ' + detailsVal);
       } else if (pagePath.includes('maintenance') || propertyVal) {
-        smsLines.push('🏢 PROPERTY MAINTENANCE REQUEST');
+        smsLines.push('🏢 IMPERIAL PROPERTY CARE REQUEST');
         if (nameVal) smsLines.push('• Name: ' + nameVal);
         if (emailVal) smsLines.push('• Email: ' + emailVal);
         if (propertyVal) smsLines.push('• Property: ' + propertyVal);
